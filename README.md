@@ -1,0 +1,53 @@
+# KOSTJUM — Chrome extensions and games
+
+Browser tools for everyday work and screen-smashing games for a quick break.
+
+[Browse all projects on itch.io](https://kostjum.itch.io/)
+
+## Click2Excel
+
+[![Click2Excel — website cards become spreadsheet rows](images/click2excel.png)](https://kostjum.itch.io/click2excel)
+
+Collect repeating website cards and standard HTML tables in Chrome. Review the rows and columns in the side panel before exporting. Free CSV supports up to 30 rows and 5 columns. Optional PRO adds XLSX export, reusable templates and collection across multiple pages on supported websites.
+
+[See screenshots, demo and installation](https://kostjum.itch.io/click2excel)
+
+## ChangeSpot
+
+[![ChangeSpot — compare webpage text and prices](images/changespot.png)](https://kostjum.itch.io/changespot)
+
+Save a price, stock label or text fragment as a baseline and compare it when you revisit a page. Checks run on open pages. The free version includes three watches and ten history entries per watch. Optional PRO expands limits and adds detailed comparison and JSON import/export.
+
+[See screenshots and installation instructions](https://kostjum.itch.io/changespot)
+
+## T9 for Chats
+
+[![T9 for Chats — Russian and English word suggestions](images/t9-for-chats.png)](https://kostjum.itch.io/t9-for-chats)
+
+Russian and English word suggestions beside supported text fields in Chrome. Choose a suggestion with the arrow keys and insert it with Tab. Enable the extension on selected sites, adjust when suggestions appear and import or export your personal dictionary. A paid license is required for the main autocomplete feature.
+
+[See setup and the official store link](https://kostjum.itch.io/t9-for-chats)
+
+## WRECKTOP
+
+[![WRECKTOP — screen-destruction playground for Windows](images/wrecktop.png)](https://kostjum.itch.io/wrecktop)
+
+A screen-destruction game for Windows 11 x64. Play Free Destroy or defend against insects in Bug Rush. Switch tools with the mouse wheel or number keys and press Esc to exit. English and Russian interfaces are available. See the project page for current downloads and free/PRO features.
+
+[Watch gameplay and download WRECKTOP](https://kostjum.itch.io/wrecktop)
+
+## Desktop Wrecker
+
+[![Desktop Wrecker — browser screen destruction and insect defense](images/desktop-wrecker.png)](https://kostjum.itch.io/desktop-wrecker)
+
+A destruction game for desktop Chrome and Edge. Experiment with tools in Free Play or fight the insect swarm in Screen Defense. Includes English and Russian interfaces, sound controls and an economy mode. Try every tool during the first 90 seconds of a browser session, then continue with the free tools or unlock additional tools with optional PRO.
+
+[See gameplay, installation and official store links](https://kostjum.itch.io/desktop-wrecker)
+
+---
+
+Promotional illustrations were generated with AI. Actual product screenshots, current terms and downloads are on the linked project pages.
+
+## По-русски
+
+Пять проектов автора kostjum. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
