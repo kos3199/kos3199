@@ -1,8 +1,16 @@
-# KOSTJUM — Chrome extensions and games
+# KOSTJUM — Windows apps, browser tools and games
 
 Browser tools for everyday work and screen-smashing games for a quick break.
 
 [Browse all projects on itch.io](https://kostjum.itch.io/)
+
+## New: KOSTJUM Media Toolbox 4.1.1
+
+Local video, photo and audio processing for Windows, with batch workflows and optional local AI models. Seven-day unrestricted trial, then a one-time USD $9.99 license through Stripe. One computer with transfer; paid use works offline. The EXE is available now; Microsoft Store certification is in progress.
+
+[![Actual KOSTJUM Media Toolbox workspace](https://kostjum.pages.dev/assets/toolbox/toolbox-workspace.png)](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
+
+[Read the launch announcement](announcements/kostjum-media-toolbox-4.1.1.md) · [Product and downloads](https://kostjum.pages.dev/products/kostjum-media-toolbox/) · [Support](https://kostjum.pages.dev/support/toolbox/) · [Privacy](https://kostjum.pages.dev/privacy/toolbox/)
 
 ## Click2Excel
 
@@ -60,4 +68,4 @@ Promotional illustrations were generated with AI. Actual product screenshots, cu
 
 ## По-русски
 
-Пять проектов автора kostjum. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Любителям игр типа Desktop Destroyer подойдут разрушитель рабочего стола WRECKTOP и разрушитель страницы браузера Desktop Wrecker. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
+Шесть проектов автора kostjum. KOSTJUM Media Toolbox обрабатывает видео, фото и аудио локально: 7 дней полного триала, затем разовая лицензия $9.99. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Любителям игр типа Desktop Destroyer подойдут разрушитель рабочего стола WRECKTOP и разрушитель страницы браузера Desktop Wrecker. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
