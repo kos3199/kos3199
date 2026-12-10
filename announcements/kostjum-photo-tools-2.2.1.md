@@ -15,6 +15,7 @@ Optional local AI adds background removal and replacement, image enlargement, de
 - [Support and activation help](https://kostjum.pages.dev/support/photo-tools/)
 - [Privacy policy](https://kostjum.pages.dev/privacy/photo-tools/)
 - [Application terms and third-party licenses](https://kostjum.pages.dev/licenses/photo-tools/)
+- [Launch post in English, Russian, German and Danish](https://kostjum.itch.io/kostjum-photo-tools/devlog/1849670/kostjum-photo-tools-221-is-out-local-photo-editing-for-windows)
 
 Windows 10 version 2004+ / Windows 11 x64. English, Russian, German and Danish; light and dark themes. Basic editing needs 4 GB RAM; AI requirements depend on the model and image size. Optional models are approximately 25 MB–2 GB each. CPU/Vulkan helper programs are included in the installer; model downloads contain data only.
 
