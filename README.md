@@ -4,7 +4,17 @@ Browser tools for everyday work and screen-smashing games for a quick break.
 
 [Browse all projects on itch.io](https://kostjum.itch.io/)
 
-## New: KOSTJUM Media Toolbox 4.1.1
+## New: KOSTJUM Photo Tools 2.2.1
+
+Local photo editor, background remover, image resizer and batch image converter for Windows. A simple mode covers eight everyday tasks; an advanced mode offers 23 tools and reusable processing chains. Optional local AI adds enlargement, denoising, repair and generated backgrounds. Compare AI results: models can invent detail.
+
+[![Actual KOSTJUM Photo Tools editor](https://kostjum.pages.dev/assets/photo-tools/screenshots/editor-background-en.png)](https://kostjum.pages.dev/products/kostjum-photo-tools/)
+
+Full seven-calendar-day trial, then a one-time USD $9.99 license including applicable taxes through Stripe inside the app. One active PC with explicit transfer; paid use works offline indefinitely. The EXE is available on itch.io; Microsoft Store certification is in progress. The calculated IARC rating is 18+ because of optional generative content.
+
+[Read the launch announcement](announcements/kostjum-photo-tools-2.2.1.md) · [Windows download](https://kostjum.itch.io/kostjum-photo-tools) · [Product and examples](https://kostjum.pages.dev/products/kostjum-photo-tools/) · [Support](https://kostjum.pages.dev/support/photo-tools/) · [Privacy](https://kostjum.pages.dev/privacy/photo-tools/) · [Licenses and native component sources](https://kostjum.pages.dev/licenses/photo-tools/)
+
+## KOSTJUM Media Toolbox 4.1.1
 
 Local video, photo and audio processing for Windows, with batch workflows and optional local AI models. Seven-day unrestricted trial, then a one-time USD $9.99 license through Stripe. One computer with transfer; paid use works offline. The EXE is available now; Microsoft Store certification is in progress.
 
@@ -68,4 +78,4 @@ Promotional illustrations were generated with AI. Actual product screenshots, cu
 
 ## По-русски
 
-Шесть проектов автора kostjum. KOSTJUM Media Toolbox обрабатывает видео, фото и аудио локально: 7 дней полного триала, затем разовая лицензия $9.99. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Любителям игр типа Desktop Destroyer подойдут разрушитель рабочего стола WRECKTOP и разрушитель страницы браузера Desktop Wrecker. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
+Семь проектов автора kostjum. KOSTJUM Photo Tools — фоторедактор, удаление и замена фона, увеличение изображений и пакетная конвертация для Windows: 7 дней полного триала, затем лицензия $9.99 один раз. KOSTJUM Media Toolbox обрабатывает видео, фото и аудио локально: 7 дней полного триала, затем разовая лицензия $9.99. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Любителям игр типа Desktop Destroyer подойдут разрушитель рабочего стола WRECKTOP и разрушитель страницы браузера Desktop Wrecker. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
