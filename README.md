@@ -16,7 +16,7 @@ Full seven-calendar-day trial, then a one-time USD $9.99 license including appli
 
 ## KOSTJUM Media Toolbox 4.2.0
 
-Local video editor, cutter, converter and compressor with 34 video, audio and subtitle tools. New horizontal 16:9 framing with blur, solid padding or crop; vertical 9:16 clips, illustrated controls and reusable batch workflows. Seven unrestricted days, then USD $9.99 once through Stripe. One computer with transfer; paid activation works offline. EXE 4.2.0 is available; Store currently offers 4.1.1 while the update is prepared for certification.
+Local video editor, cutter, converter and compressor with 34 video, audio and subtitle tools. New horizontal 16:9 framing with blur, solid padding or crop; vertical 9:16 clips, illustrated controls and reusable batch workflows. Seven unrestricted days, then USD $9.99 once through Stripe. One computer with transfer; paid activation works offline. EXE 4.2.0 is available; Store currently offers 4.1.1 while 4.2.0 is in certification with automatic publication after approval.
 
 [![Actual Toolbox 4.2.0 workspace](https://kostjum.pages.dev/assets/toolbox/en-catalog-4.2.0.png)](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
 
