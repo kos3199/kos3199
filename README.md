@@ -14,13 +14,13 @@ Full seven-calendar-day trial, then a one-time USD $9.99 license including appli
 
 [Read the launch announcement](announcements/kostjum-photo-tools-2.2.1.md) · [Windows download](https://kostjum.itch.io/kostjum-photo-tools) · [Product and examples](https://kostjum.pages.dev/products/kostjum-photo-tools/) · [Support](https://kostjum.pages.dev/support/photo-tools/) · [Privacy](https://kostjum.pages.dev/privacy/photo-tools/) · [Licenses and native component sources](https://kostjum.pages.dev/licenses/photo-tools/)
 
-## KOSTJUM Media Toolbox 4.1.1
+## KOSTJUM Media Toolbox 4.2.0
 
-Local video, photo and audio processing for Windows, with batch workflows and optional local AI models. Seven-day unrestricted trial, then a one-time USD $9.99 license through Stripe. One computer with transfer; paid use works offline. The EXE is available now; Microsoft Store certification is in progress.
+Local video editor, cutter, converter and compressor with 34 video, audio and subtitle tools. New horizontal 16:9 framing with blur, solid padding or crop; vertical 9:16 clips, illustrated controls and reusable batch workflows. Seven unrestricted days, then USD $9.99 once through Stripe. One computer with transfer; paid activation works offline. EXE 4.2.0 is available; Store currently offers 4.1.1 while the update is prepared for certification.
 
-[![Actual KOSTJUM Media Toolbox workspace](https://kostjum.pages.dev/assets/toolbox/toolbox-workspace.png)](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
+[![Actual Toolbox 4.2.0 workspace](https://kostjum.pages.dev/assets/toolbox/en-catalog-4.2.0.png)](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
 
-[Read the launch announcement](announcements/kostjum-media-toolbox-4.1.1.md) · [Product and downloads](https://kostjum.pages.dev/products/kostjum-media-toolbox/) · [Support](https://kostjum.pages.dev/support/toolbox/) · [Privacy](https://kostjum.pages.dev/privacy/toolbox/)
+[Release announcement](announcements/kostjum-media-toolbox-4.1.1.md) · [Product and downloads](https://kostjum.pages.dev/products/kostjum-media-toolbox/) · [Installation guide](https://kostjum.pages.dev/assets/toolbox/install-guide-en.png) · [Support](https://kostjum.pages.dev/support/toolbox/) · [Privacy](https://kostjum.pages.dev/privacy/toolbox/)
 
 ## Click2Excel
 
@@ -78,4 +78,4 @@ Promotional illustrations were generated with AI. Actual product screenshots, cu
 
 ## По-русски
 
-Семь проектов автора kostjum. KOSTJUM Photo Tools — фоторедактор, удаление и замена фона, увеличение изображений и пакетная конвертация для Windows: 7 дней полного триала, затем лицензия $9.99 один раз. KOSTJUM Media Toolbox обрабатывает видео, фото и аудио локально: 7 дней полного триала, затем разовая лицензия $9.99. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Любителям игр типа Desktop Destroyer подойдут разрушитель рабочего стола WRECKTOP и разрушитель страницы браузера Desktop Wrecker. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
+Семь проектов автора kostjum. KOSTJUM Photo Tools — фоторедактор, удаление и замена фона, увеличение изображений и пакетная конвертация для Windows: 7 дней полного триала, затем лицензия $9.99 один раз. KOSTJUM Media Toolbox 4.2.0 обрабатывает видео, звук и субтитры локально: 7 дней полного триала, затем разовая лицензия $9.99. Click2Excel собирает данные сайтов в таблицы, ChangeSpot отслеживает изменения текста и цен при посещении страниц, T9 for Chats подсказывает русские и английские слова. WRECKTOP — игра для Windows, Desktop Wrecker — игра для Chrome и Edge. Любителям игр типа Desktop Destroyer подойдут разрушитель рабочего стола WRECKTOP и разрушитель страницы браузера Desktop Wrecker. Откройте страницу нужного проекта на itch.io, чтобы посмотреть реальные скриншоты и способы установки.
