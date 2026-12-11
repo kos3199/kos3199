@@ -1,26 +1,25 @@
-# KOSTJUM Media Toolbox 4.1.1 is available for Windows
+# KOSTJUM Media Toolbox 4.2.0 — video workflows for Windows
 
-9 December 2026
+11 December 2026
 
-KOSTJUM Media Toolbox brings everyday video, photo and audio processing into one local desktop workspace. Convert, trim and resize media, prepare vertical clips, add subtitles/text, and save repeatable workflows with a persistent batch queue and watched folders.
+A clearer local video workbench with **34 video, audio and subtitle tools**: trim, split, merge, convert, compress, resize, crop, rotate, change speed, extract audio or frames, make GIFs and add text or subtitles. Save reusable chains, process batches in the persistent queue and watch folders.
 
-Optional local models add Whisper transcription, background removal, scene detection and image upscaling. Toolbox does not upload source media or generated results. Model downloads and initial activation require internet.
+New in 4.2.0: illustrated tools, sliders beside exact numeric controls, reset buttons, guided steps and a persistent status bar. First launch is English; English, Russian, German and Danish remain available. Standalone Photo Studio has been removed from the main interface; audio and subtitle tools remain part of video workflows.
 
-**Try all processing features for seven days, then use a one-time USD $9.99 license**, with applicable tax included as shown at Stripe checkout. No subscription. One active computer with transfer; paid use can stay offline indefinitely. A transferred/refunded installation is disabled at its next online check. The installer download is free; the application is proprietary, not freeware or open source. Its third-party components retain their own licenses.
+Prepare vertical 9:16 or horizontal 16:9 video. The new horizontal tool offers a blurred source background, solid-color padding or center crop. Fit modes preserve proportions; cropping removes edges. Optional Whisper speech models download only when selected. Media processing stays on your computer. Results depend on the input and hardware; stabilization has limits on repeating patterns, strong motion and rolling shutter.
 
-- [Product details and actual screenshots](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
-- [Windows EXE download on itch.io](https://kostjum.itch.io/kostjum-media-toolbox)
-- [Support and activation help](https://kostjum.pages.dev/support/toolbox/)
-- [Privacy policy](https://kostjum.pages.dev/privacy/toolbox/)
-- [Application terms, notices and corresponding third-party sources](https://kostjum.pages.dev/licenses/toolbox/)
-- [Launch devlog](https://kostjum.itch.io/kostjum-media-toolbox/devlog/1845870/kostjum-media-toolbox-411-is-out-local-media-workflows-for-windows)
+**Seven unrestricted days, then USD $9.99 once**, with applicable tax included as shown at Stripe checkout inside the app. No subscription or itch.io payment. One active computer with explicit transfer; paid activation works offline indefinitely. A transferred/refunded installation is disabled at its next online check. Reinstalling does not restart the trial. Keep your recovery key private.
 
-Windows 10 version 2004+ / Windows 11, x64. Interface: English, Russian, German and Danish; light/dark themes. Optional AI work depends on the selected model and available hardware.
+- [Product, actual screenshots and installation guide](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
+- [EXE 4.2.0 download on itch.io](https://kostjum.itch.io/kostjum-media-toolbox)
+- [Microsoft Store](https://apps.microsoft.com/detail/9PHR9B0RD1BG) — 4.1.1 is published; 4.2.0 is being submitted for certification and will follow Microsoft approval.
+- [Support](https://kostjum.pages.dev/support/toolbox/) · [Privacy](https://kostjum.pages.dev/privacy/toolbox/) · [License and corresponding third-party sources](https://kostjum.pages.dev/licenses/toolbox/)
+- [Installation picture](https://kostjum.pages.dev/assets/toolbox/install-guide-en.png)
 
-The direct EXE is unsigned. SHA-256: `a2eb51037ee8988a7d892597c6319783b17f15c607f665bb1f6b9f54676a36c6`. Compare the released file's hash and follow Windows security guidance if a warning appears.
+Windows 10 version 2004+ / Windows 11, x64. Direct EXE is unsigned. Smart App Control may block it and has no per-file Allow button; do not disable Windows protection. Use Microsoft Store if blocked. A matching checksum identifies the release file, not a signing certificate or a safety guarantee.
 
-The final MSIX passed local WACK with zero required failures and has been **submitted to Microsoft Store for certification**. Store approval has not been granted yet. Automatic publication is enabled after successful certification. [Store product link, available after approval](https://apps.microsoft.com/detail/9PHR9B0RD1BG).
+EXE SHA-256: `8d0a6847c0138cdaf209e0855cae88ca01648c2665cc4d8d47a56fd77aa5d307` (316639063 bytes).
 
-Corresponding FFmpeg source downloads are free: all three archive parts, reconstruction instructions and checksums are linked from the license page. Development used AI-assisted coding and writing.
+4.2.0 includes the same audited FFmpeg runtime as 4.1.1; the free corresponding-source parts labeled 4.1.1 apply to both. All three parts, reconstruction instructions and checksums remain available. Proprietary application source is not published. AI-assisted coding, writing and tool illustrations were used.
 
 Developer: kostjum, Denmark. Support: kostjum@outlook.com.
