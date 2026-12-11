@@ -12,7 +12,7 @@ Prepare vertical 9:16 or horizontal 16:9 video. The new horizontal tool offers a
 
 - [Product, actual screenshots and installation guide](https://kostjum.pages.dev/products/kostjum-media-toolbox/)
 - [EXE 4.2.0 download on itch.io](https://kostjum.itch.io/kostjum-media-toolbox)
-- [Microsoft Store](https://apps.microsoft.com/detail/9PHR9B0RD1BG) — 4.1.1 is published; 4.2.0 is being submitted for certification and will follow Microsoft approval.
+- [Microsoft Store](https://apps.microsoft.com/detail/9PHR9B0RD1BG) — 4.1.1 is published; 4.2.0 is in certification; automatic publication is enabled after Microsoft approval.
 - [Support](https://kostjum.pages.dev/support/toolbox/) · [Privacy](https://kostjum.pages.dev/privacy/toolbox/) · [License and corresponding third-party sources](https://kostjum.pages.dev/licenses/toolbox/)
 - [Installation picture](https://kostjum.pages.dev/assets/toolbox/install-guide-en.png)
 
